@@ -1,24 +1,31 @@
 import logo from './logo.svg';
 import './App.css';
+import Navbar from './components/Navbar';
+import ProductList from './components/ProductList'
 
 function App() {
+  const productList =[
+    {
+      price:9999,
+      name:"Iphone 10S Max",
+      quantity:0,
+
+    },
+     {
+      price:999,
+      name:"Moto g54 5G",
+      quantity:0,
+
+    }
+  ]
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar />
+      <main className='container mt-5'>
+      <ProductList product={productList}/>
+      </main>
+     { /*<Footer/> */}
+    </>
   );
 }
 
